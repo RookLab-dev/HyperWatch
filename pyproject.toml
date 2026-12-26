@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Hyperwatch - A real-time alert system for HyperCore events"
 readme = "README.md"
 authors = [
-  { name = "Daniel Mordred", email = "danielmordred491@gmail.com" }
+  { name = "Daniel Mordred" }
 ]
 license = "MIT"
 requires-python = ">=3.8"
@@ -33,5 +33,5 @@ dev = [
 
 
 [project.urls]
-Homepage = "https://github.com/Rook0z/HyperWatch"
-Issues = "https://github.com/Rook0z/HyperWatch/issues"
+Homepage = "https://github.com/RookLab-dev/HyperWatch"
+Issues = "https://github.com/RookLab-dev/HyperWatch/issues"
