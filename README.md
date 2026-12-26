@@ -18,7 +18,7 @@ Monitor a Hyperliquid wallet from Python. HyperWatch listens for wallet activity
 From a terminal with Python and Git installed, create an isolated environment.
 
 ```bash
-git clone https://github.com/Rook0z/HyperWatch.git
+git clone https://github.com/RookLab-dev/HyperWatch.git
 cd HyperWatch
 python -m venv .venv
 source .venv/bin/activate
